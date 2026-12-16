@@ -1,3 +1,12 @@
+## [1.24.3](https://github.com/gufranco/maeyomi/compare/v1.24.2...v1.24.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump filelock to 4.3.0 ([32d8f66](https://github.com/gufranco/maeyomi/commit/32d8f66fcb99eb058360333f5d4ba0203fb1c50e))
+* **deps:** require opentelemetry-api 1.45.2 ([1fec4cd](https://github.com/gufranco/maeyomi/commit/1fec4cd6132c4105e5f8b38ee109255023f547a7))
+* **scripts:** use the active gh account by default ([79d9fac](https://github.com/gufranco/maeyomi/commit/79d9fac9754cb5a625a98958c71a946aa49790d0))
+
 ## [1.24.2](https://github.com/gufranco/maeyomi/compare/v1.24.1...v1.24.2) (2026-11-11)
 
 
