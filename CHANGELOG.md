@@ -1,3 +1,10 @@
+## [1.24.4](https://github.com/gufranco/maeyomi/compare/v1.24.3...v1.24.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @axe-core/playwright to v4.14.1 ([393e805](https://github.com/gufranco/maeyomi/commit/393e805a5f0363bfa7229a435863c2b178958cc0))
+
 ## [1.24.3](https://github.com/gufranco/maeyomi/compare/v1.24.2...v1.24.3) (2026-12-16)
 
 

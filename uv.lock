@@ -762,7 +762,7 @@ wheels = [
 
 [[package]]
 name = "maeyomi"
-version = "1.24.3"
+version = "1.24.4"
 source = { editable = "." }
 dependencies = [
     { name = "pillow" },
